@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Subtitle Generator &amp; AI Caption Generator Timing Guide</title>
+<meta name="description" content="SRT vs WebVTT specs, CPS reading speed limits, and line-breaking rules for anyone using an AI subtitle generator or AI caption generator for social video.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><p><a href="index.html">← Field Guide Home</a></p><h1>AI Subtitle &amp; Caption Timing Guide</h1><p><strong>ai caption generator</strong> (~12.1K monthly searches) and <strong>ai subtitle generator</strong> (~6.6K) solve related but different jobs: subtitles represent spoken dialogue for viewers who can hear sound effects, while closed captions also describe non-speech audio like [upbeat music] or [applause].</p></header>
+
+<div class="card"><h2>SRT vs WebVTT quick reference</h2>
+<table><tr><th>Feature</th><th>SRT (.srt)</th><th>WebVTT (.vtt)</th></tr>
+<tr><td>Timestamp separator</td><td>Comma (<code>00:00:04,200</code>)</td><td>Period (<code>00:00:04.200</code>)</td></tr>
+<tr><td>Styling / positioning</td><td>Basic HTML-like tags only</td><td>CSS cue classes, positions, voice tags</td></tr>
+<tr><td>Best use</td><td>TikTok, YouTube uploads, social editors</td><td>HTML5 video players, web embeds</td></tr></table></div>
+
+<div class="card"><h2>Subtitle formatting rules that improve retention</h2>
+<ul><li>Max <strong>2 lines per cue</strong> and <strong>32–42 characters per line</strong>.</li>
+<li>Target <strong>15–17 characters per second (CPS)</strong>; stay under 20 CPS for fast dialogue.</li>
+<li>Minimum cue duration ~1 second, maximum ~6 seconds.</li>
+<li>Break lines at natural linguistic units — keep articles attached to nouns ("the engine", not "the" alone on line 1).</li>
+<li>Include speaker labels when two people speak off-screen.</li></ul>
+<p>To generate clean sidecar files in seconds, use the <a href="https://toolverseai.uk/tools/video-subtitle-generator">AI Subtitle &amp; Caption Generator (.SRT / .VTT)</a>, and pair captions with hooks written via the <a href="https://toolverseai.uk/tools/social-caption">AI caption and hook generator</a>. For a full clip-production workflow, see the <a href="https://toolverseai.uk/ai-video-creation">AI Video Creation Studio</a>.</p></div>
+<footer><p>Author: ToolVerseAI Team · Project website: <a href="https://toolverseai.uk/">ToolVerseAI</a></p></footer></body></html>
